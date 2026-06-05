@@ -1,0 +1,6 @@
+requirement_id,category,mandatory,disqualification_risk,requirement_text,source_document,source_page,status,owner_role,recommended_action
+REQ-0001,security,true,medium,"The bidder must provide evidence of SOC 2 Type II certification or an equivalent third-party security assessment.","example-rfp.pdf","p. 4","evidence_found","security","Attach SOC 2 summary and request security owner approval."
+REQ-0002,delivery,true,medium,"The bidder shall provide a 24-hour incident response SLA for severity-one incidents.","example-rfp.pdf","p. 5","needs_review","legal","Support evidence exists, but legal owner must approve SLA wording."
+REQ-0003,pricing,true,high,"Proposals missing the pricing worksheet will be considered non-responsive.","example-rfp.pdf","p. 8","blocker","finance","Create and attach the required pricing worksheet before submission."
+REQ-0004,eligibility,true,medium,"The bidder must provide at least three customer references from production deployments.","example-rfp.pdf","p. 6","blocker","proposal_manager","Only two references were found. Add one more approved reference."
+REQ-0005,technical,false,low,"The solution should support encrypted storage and audit logging.","example-rfp.pdf","p. 9","draft_ready","technical_lead","Draft response from product documentation and security policy citations."

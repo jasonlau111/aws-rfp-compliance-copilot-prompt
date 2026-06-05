@@ -1,0 +1,50 @@
+[
+  {
+    "opportunity_id": "example-cloud-document-intelligence-rfp",
+    "requirement_id": "REQ-0001",
+    "category": "security",
+    "requirement_text": "The bidder must provide evidence of SOC 2 Type II certification or an equivalent third-party security assessment.",
+    "normalized_requirement": "Provide SOC 2 Type II or equivalent third-party security assessment evidence.",
+    "mandatory": true,
+    "disqualification_risk": "medium",
+    "source_document": "example-rfp.pdf",
+    "source_page": "4",
+    "source_section": "Mandatory Requirements",
+    "confidence": 0.93,
+    "due_date": null,
+    "owner_role": "security",
+    "evidence_needed": ["SOC 2 Type II report or equivalent assessment"],
+    "available_evidence": [
+      {
+        "evidence_id": "EVID-0001",
+        "source_document": "soc2-summary.pdf",
+        "source_page": "1",
+        "relevance_score": 0.91,
+        "quote_or_summary": "Summarizes current SOC 2 Type II audit status."
+      }
+    ],
+    "status": "evidence_found",
+    "recommended_action": "Attach SOC 2 evidence package after security owner approval.",
+    "review_notes": "Confirm whether full report sharing requires NDA."
+  },
+  {
+    "opportunity_id": "example-cloud-document-intelligence-rfp",
+    "requirement_id": "REQ-0003",
+    "category": "pricing",
+    "requirement_text": "Proposals missing the pricing worksheet will be considered non-responsive.",
+    "normalized_requirement": "Completed pricing worksheet is mandatory for a responsive proposal.",
+    "mandatory": true,
+    "disqualification_risk": "high",
+    "source_document": "example-rfp.pdf",
+    "source_page": "8",
+    "source_section": "Submission Instructions",
+    "confidence": 0.96,
+    "due_date": "2026-07-15",
+    "owner_role": "finance",
+    "evidence_needed": ["completed pricing worksheet"],
+    "available_evidence": [],
+    "status": "blocker",
+    "recommended_action": "Finance owner must complete and attach the required pricing worksheet.",
+    "review_notes": "Do not submit until the pricing worksheet is present."
+  }
+]
